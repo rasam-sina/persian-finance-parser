@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Persian Finance Parser</title>
+  <link href="style.css" rel="stylesheet">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <strong><span class="mark" aria-hidden="true">آ</span>Persian Finance Parser</strong>
+      <span class="tag">Offline text analysis</span>
+    </header>
+    <h1>Read a Persian payment message</h1>
+    <p class="intro">Inspect the original words, normalized values and exact text positions.</p>
+    <p id="error" role="alert"></p>
+    <div class="row samples">
+      <div id="examples" class="row"></div>
+      <small>No external services</small>
+    </div>
+    <div class="split">
+      <section>
+        <label for="message"><h2>Message</h2></label>
+        <textarea id="message" rows="4" dir="rtl" lang="fa" maxlength="500" spellcheck="false"></textarea>
+        <div class="row"><small id="length"></small><button class="primary" id="parse">Extract fields →</button></div>
+        <p class="note">Use invented data. The local parser reads explicit amounts in rials or tomans.</p>
+      </section>
+      <section aria-live="polite">
+        <div class="row"><h2>Detected fields</h2><strong id="count"></strong></div>
+        <div id="results"></div>
+        <p id="status" class="note"></p>
+      </section>
+    </div>
+    <footer>Local demo &nbsp; / &nbsp; Synthetic examples only</footer>
+  </main>
+</body>
+</html>
